@@ -1,4 +1,4 @@
-# Chatbot Platform
+# AI Chatbot Platform
 
 A self-hosted chatbot platform with a **Python / FastAPI backend** and an **embeddable TypeScript SDK**. Deployers run the backend on their own infrastructure, retain full server-side control over AI-provider keys, bot prompts, and knowledge bases, and embed chat into any host website or application.
 
