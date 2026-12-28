@@ -1095,7 +1095,7 @@ Verification:
   `401 UNAUTHORIZED` with `WWW-Authenticate: Bearer` and `X-Request-ID`
   (additionally verified `413 INVALID_REQUEST` with CORS header and `422`
   `CreateConversationRequest.metadata` depth check on live `sdk-api-1`).
-- Hosted [CI #180](https://github.com/Nikul0602/chatbot_sdk/actions/runs/50660422470)
+- Hosted [CI #180](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/50660422470)
   on `ca2b724` failed during collection because `test_errors.py` imported
   `app.main` before the six required deployment settings were available. The
   shared application fixture now supplies fake settings before importing
@@ -1948,7 +1948,7 @@ Verification:
   with PostgreSQL configured.
 - SDK unit tests, typecheck, widget tests, and package builds passed.
 - Hosted
-  [CI #131](https://github.com/Nikul0602/chatbot_sdk/actions/runs/48787803665)
+  [CI #131](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/48787803665)
   failed eight chat tests on `ad50d31` because the real knowledge service
   constructor loaded required settings.
 - With deployment variables and dotenv loading disabled, the focused suite
@@ -3549,13 +3549,13 @@ Verification:
 - PostgreSQL emitted a collation-version mismatch warning for the existing
   database volume (created with 2.41; current OS provides 2.36). The database
   setting was left unchanged; migration and retrieval checks passed.
-- GitHub Actions [CI run 47823819386](https://github.com/Nikul0602/chatbot_sdk/actions/runs/47823819386)
+- GitHub Actions [CI run 47823819386](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/47823819386)
   on pushed commit `a2c83cbd7ceaab5ea3b10db94cae98d49eba02e0`
   (2026-12-07) passed the backend dependency install, Ruff, mypy, and tests.
   The overall workflow failed because the SDK Tests step failed; the SDK Build
   step was skipped. This run is later than the Phase 3.3 implementation and
   corrections recorded above.
-- The later [CI run 47997087433](https://github.com/Nikul0602/chatbot_sdk/actions/runs/47997087433)
+- The later [CI run 47997087433](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/47997087433)
   on commit `3d473b8a070b25a3dbcad21d5ea57fb02dce1d7b`
   (2026-12-08) passed both backend and SDK jobs, including backend Ruff, mypy,
   and tests plus SDK tests and build.
@@ -3851,7 +3851,7 @@ Verification:
   ping endpoint after removing the placeholder proxy environment values.
   `Test-NetConnection registry.npmjs.org -Port 443` succeeded, but this did not
   restore npm registry requests.
-- GitHub Actions CI run [47846877521](https://github.com/Nikul0602/chatbot_sdk/actions/runs/47846877521)
+- GitHub Actions CI run [47846877521](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/47846877521)
   on commit `3e9d8f51e9ef63ddaf01bce4207da6d8cc13e656` (2026-12-07) passed
   backend dependency installation, Ruff, mypy, and backend tests. The SDK
   dependency install passed, but its Tests step failed on one unhandled
@@ -3918,7 +3918,7 @@ Verification:
 - Node.js TypeScript-stripping smoke check for event dispatch, event isolation,
   and idempotent unsubscribe: passed.
 - `git diff --check`: passed.
-- GitHub Actions run [47846877521](https://github.com/Nikul0602/chatbot_sdk/actions/runs/47846877521)
+- GitHub Actions run [47846877521](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/47846877521)
   on commit `3e9d8f5` ran the EventEmitter suite: all 5 EventEmitter tests
   passed. The overall SDK Tests step failed due to the unhandled timeout
   rejection in `tests/transport.test.ts`; the SDK Build step was skipped.
@@ -3996,7 +3996,7 @@ Verification:
   `vitest` is unavailable; no Vitest cases ran. Typecheck and build could not
   be run without SDK dependencies. Node checks do not replace those checks.
 - `git diff --check`: passed. No external APIs or live services were called.
-- Hosted [CI run 48294617842](https://github.com/Nikul0602/chatbot_sdk/actions/runs/48294617842)
+- Hosted [CI run 48294617842](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/48294617842)
   on current commit `51f370e31277614022ec42f8f273904d54dedf36` (2026-12-09)
   passed backend checks and SDK dependency installation. SDK typecheck failed
   with TS2352 at `tests/conversation_store.test.ts:189`: the deliberately mixed/
@@ -4101,7 +4101,7 @@ Verification:
   the earlier online install failed with `ECONNRESET` outside the sandbox.
 - `git diff --check`: passed. API responses and host token providers were
   mocked; no live AI-provider calls or Docker acceptance run occurred.
-- Hosted [CI run 48294617842](https://github.com/Nikul0602/chatbot_sdk/actions/runs/48294617842)
+- Hosted [CI run 48294617842](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/48294617842)
   on `51f370e` includes this client implementation but fails SDK typecheck on
   the ConversationStore negative-test cast tracked under Phase 4.3. SDK Tests
   and Build were skipped, so the client Vitest suite has not yet run in CI.
@@ -4197,7 +4197,7 @@ Verification:
   passed. The package build produced CJS, ESM, and declarations. The widget
   source also bundled once per worker for the browser tests.
 - Python YAML parsing succeeded for `.github/workflows/ci.yml`.
-- Hosted [CI #124](https://github.com/Nikul0602/chatbot_sdk/actions/runs/48607247774)
+- Hosted [CI #124](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/48607247774)
   passed on `082b511` on 2026-12-10 (IST), including Chromium installation,
   SDK typecheck, 81 Vitest tests, all 12 widget browser tests, and package builds.
 - `git diff --check` passed.
@@ -4281,7 +4281,7 @@ Verification:
   dynamic transcript `tabindex`, history and live replies, ARIA live region
   updates, scroll position (including host `hidden` toggling), reset and end
   cleanup, clean resubscription, and client removal during a send.
-- Hosted [CI #124](https://github.com/Nikul0602/chatbot_sdk/actions/runs/48607247774)
+- Hosted [CI #124](https://github.com/Nikul0602/ai-chatbot-platform/actions/runs/48607247774)
   passed on `082b511` on 2026-12-10 (IST). All 81 SDK tests, 12 Chromium widget
   tests, typecheck, and package builds passed; the backend job also passed Ruff,
   mypy, and all 213 tests. Every workflow step completed successfully.
