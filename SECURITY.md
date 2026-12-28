@@ -5,7 +5,7 @@
 Please **do not** report security vulnerabilities through public GitHub issues.
 
 Instead, report vulnerabilities privately using GitHub Private Vulnerability Reporting for this repository:
-https://github.com/Nikul0602/chatbot_sdk/security/advisories/new
+https://github.com/Nikul0602/ai-chatbot-platform/security/advisories/new
 
 If private reporting is not enabled yet, open a minimal issue asking the maintainer for a private contact channel without disclosing exploit details, tokens, or reproduction payloads.
 
